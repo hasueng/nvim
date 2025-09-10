@@ -5,6 +5,7 @@
 -- 1. Neovim 기본 옵션 설정
 -- -----------------------------------------------------------------------------
 vim.g.mapleader = " " -- 리더 키 설정
+vim.g.python3_host_prog = os.getenv("HOME") .. "/.venvs/nvim/bin/python"
 
 local opt = vim.opt
 
